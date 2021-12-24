@@ -1,7 +1,7 @@
 ## Krrish Gayash
 ## 7 years old
-## Theme of project - "ARE YOU COVID READY?"
-## Name of project - "Health and Medicine"
+## Theme of project - "Health and Medicine"
+## Name of project - "ARE YOU COVID READY?"
 
 while(1):
     total=0
